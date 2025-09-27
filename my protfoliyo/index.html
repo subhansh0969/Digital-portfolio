@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dwivedi Subhansh — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">Dwivedi Subhansh Radheyshyam</a>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <a class="btn small" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <h1 class="name">Dwivedi Subhansh <span>Radheyshyam</span></h1>
+        <h2 class="typing" data-words='["MCA Student","Web Developer","AI Enthusiast"]'></h2>
+        <p class="lead">I build clean, modern web experiences and learning-focused projects — currently pursuing MCA.</p>
+        <div class="cta-row">
+          <a class="btn" href="Dwivedi_Subhansh_Resume_se.pdf" download>Download Resume</a>
+          <a class="btn outline" href="https://github.com/subhansh0969">View Projects</a>
+        </div>
+      </div>
+      <div class="hero-right" aria-hidden>
+        <div class="card-profile">
+          <img src="profile pic.jpeg" alt="Profile" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about container reveal" id="about">
+      <h3>About Me</h3>
+      <div class="about-grid">
+        <p>Hi! I'm <strong>Dwivedi Subhansh</strong>, an MCA student skilled in frontend development, basic backend, and machine learning concepts. I enjoy building projects that are approachable, accessible, and performant.</p>
+        <div class="about-actions">
+          <a class="btn" href="Dwivedi_Subhansh_Resume_se.pdf" download>Download Resume</a>
+          <a class="link" href="#contact">Let's talk</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills container reveal" id="skills">
+      <h3>Skills</h3>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-header">
+            <span>HTML & CSS</span>
+            <span class="skill-value">90%</span>
+          </div>
+          <div class="progress" data-value="90">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>JavaScript</span>
+            <span class="skill-value">85%</span>
+          </div>
+          <div class="progress" data-value="85">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>React</span>
+            <span class="skill-value">75%</span>
+          </div>
+          <div class="progress" data-value="75">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header">
+            <span>Python & ML</span>
+            <span class="skill-value">70%</span>
+          </div>
+          <div class="progress" data-value="70">
+            <div class="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects container reveal" id="projects">
+      <h3>Projects</h3>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="ml">ML</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card" data-category="web">
+          <img src="one.png" alt="Project 1" loading="lazy">
+          <div class="project-body">
+            <h4>Portfolio Website</h4>
+            <p>Responsive portfolio built with modern HTML, CSS, and vanilla JS. Includes animations and accessibility improvements.</p>
+            <div class="card-actions">
+              <button class="btn small view" data-title="Portfolio Website" data-desc="A clean portfolio with animations and project modal." data-img="assets/project1.png">View</button>
+              <a class="link" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="ml">
+          <img src="two.png" alt="Project 2" loading="lazy">
+          <div class="project-body">
+            <h4>Traffic Sign Recognition</h4>
+            <p>Deep learning model using TensorFlow for classifying traffic signs — included Flask demo UI.</p>
+            <div class="card-actions">
+              <button class="btn small view" data-title="Traffic Sign Recognition" data-desc="CNN model + Flask demo UI." data-img="assets/project2.png">View</button>
+              <a class="link" href="#">Paper</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="mobile">
+          <img src="three.png" alt="Project 3" loading="lazy">
+          <div class="project-body">
+            <h4>Voice-Controlled Home Automation</h4>
+            <p>Prototype using Python for voice commands, integrated with IoT simulation for lights and switches.</p>
+            <div class="card-actions">
+              <button class="btn small view" data-title="Voice Home" data-desc="Voice control prototype for home automation." data-img="assets/project3.png">View</button>
+              <a class="link" href="#">Demo</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact container reveal" id="contact">
+      <h3>Contact</h3>
+      <div class="contact-grid">
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <input id="name" name="name" required autocomplete="name" />
+            <label for="name">Full name</label>
+            <small class="error"></small>
+          </div>
+
+          <div class="field">
+            <input id="email" name="email" type="email" required autocomplete="email" />
+            <label for="email">Email</label>
+            <small class="error"></small>
+          </div>
+
+          <div class="field">
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <label for="message">Message</label>
+            <small class="error"></small>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn outline" type="reset">Reset</button>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <p><strong>Email:</strong> shubhanshdubey0969@gmail.com</p>
+          <p><strong>Phone:</strong> 8956738482</p>
+          <div class="socials">
+            <a href="https://linkedin.com/in/dwivedi-subhansh-radheyshyam-263130260/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Twitter</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Dwivedi Subhansh. All rights reserved.</div>
+    <button id="scroll-top" title="Scroll to top">↑</button>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      <img id="modal-img" src="" alt="">
+      <h4 id="modal-title"></h4>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
